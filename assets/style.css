@@ -1474,3 +1474,4 @@ html.zhuyin .wz::before { content: attr(data-r); position: absolute; left: 0; to
 @keyframes ra-mini-in { 50% { transform: scale(1.5); } }
 .ra-pop.mini { width: 30px; height: 30px; }
 @media (prefers-reduced-motion: reduce) { .ra-mini.on { animation: none; } }
+html.zhuyin .zy-only { display: inline-block; font-size: 2em; line-height: 1; vertical-align: -.35em; margin-inline-start: -1em; margin-inline-end: -.08em; clip-path: inset(-10% -6% -10% 66.6%); }
