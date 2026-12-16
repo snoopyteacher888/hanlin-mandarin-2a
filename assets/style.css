@@ -1479,5 +1479,5 @@ html.zhuyin .zy-only { display: inline-block; font-size: 2em; line-height: 1; ve
 .ws-paper.ws-vert .ws-zcol, .ws-paper.ws-vert .ws-zcol * { font-family: var(--font) !important; }
 .ws-vert .ws-zcol { width: 1.85em; }
 .ws-vert .ws-zcol .ws-ztone { left: .9em; top: -.1em; font-size: .75em; width: 1em; text-align: left; }
-.ws-pin { min-width: max(8em, calc(var(--pl, 0) * 1.4em + 1em)); }
-.ws-vert .ws-vpage .ws-pin { inline-size: max(7em, calc(var(--pl, 0) * 1.4em + 1em)); }
+.ws-pin { min-width: max(3em, calc(var(--pl, 0) * 1.4em + 1em)); }
+.ws-vert .ws-vpage .ws-pin { inline-size: max(3em, calc(var(--pl, 0) * 1.4em + 1em)); }
