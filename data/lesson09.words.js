@@ -127,7 +127,12 @@
       say: [],
       words: [],
       choose: [],
-      make: [],
+      make: [
+        { id: 'pm1', word: '蔬菜', clue: '提示：你喜歡吃什麼蔬菜？', model: '多吃蔬菜身體會更健康。' },
+        { id: 'pm2', word: '細心', clue: '提示：誰做事很細心？', model: '媽媽很細心的幫我檢查書包。' },
+        { id: 'pm3', word: '通通', clue: '提示：什麼東西全部都一樣處理？', model: '弟弟把玩具通通收進箱子裡。' },
+        { id: 'pm4', word: '淡淡', clue: '提示：什麼味道或顏色淡淡的？', model: '花園裡有淡淡的花香。' }
+      ],
       phrase2: {
         intro: { example: '爸爸來洗洗碗', img: 'pz-dad-dishes.png', parts: [{ text: '爸爸', role: '誰' }, { text: '來' }, { text: '洗洗', role: '疊字動作' }, { text: '碗', role: '什麼東西' }],
           explain: '先說是誰，加上「來」，再把動作說兩次，最後說做什麼東西。聽起來很輕鬆、很有趣。' },
